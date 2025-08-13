@@ -132,6 +132,14 @@ footer {
     font-size: 1rem;
     margin-top: 8px;
   }
+  main {
+    margin-top: 130px;
+  }
+  .item-order {
+    width: 90%;
+    height: auto;
+    padding: 20px;
+  }
   .project {
     grid-template-columns: 1fr 1fr;
   }
@@ -155,6 +163,9 @@ footer {
     gap: 8px;
     align-items: flex-start;
     font-size: 0.95rem;
+  }
+  .section {
+    margin-top: 100px;
   }
   .project {
     grid-template-columns: 1fr;
